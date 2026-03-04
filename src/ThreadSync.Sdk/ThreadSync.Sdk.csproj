@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <PackageId>ThreadSync.Sdk</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Cichocki</Authors>
+    <Description>Official C# SDK for the ThreadSync API — enterprise data integration platform.</Description>
+    <PackageProjectUrl>https://github.com/threadsync-infrastructure/threadsync-csharp</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/threadsync-infrastructure/threadsync-csharp</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageTags>threadsync;sdk;integration;sync</PackageTags>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>
