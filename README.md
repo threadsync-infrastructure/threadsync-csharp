@@ -8,14 +8,16 @@ Official C# SDK for the [ThreadSync](https://threadsync.io) API — enterprise d
 
 ## Installation
 
+> **Preview**: SDKs are in preview and installed from GitHub. NuGet packages will be available at GA.
+
 ```bash
-dotnet add package ThreadSync.Sdk
+git clone https://github.com/threadsync-infrastructure/threadsync-csharp.git
 ```
 
-Or via the NuGet Package Manager:
+Then add a project reference to your `.csproj`:
 
-```
-Install-Package ThreadSync.Sdk
+```xml
+<ProjectReference Include="../threadsync-csharp/src/ThreadSync.Sdk/ThreadSync.Sdk.csproj" />
 ```
 
 ## Quick Start
